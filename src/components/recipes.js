@@ -51,7 +51,7 @@ const RecipeCard = ({item, index, navigation})=>{
                 /> */}
                 <CachedImages
                  source={{uri: item?.strMealThumb}}
-                 style={{width: "100%", height: index % 3 == 0 ? hp(25) : hp(35), borderRadius: 35 }}
+                 style={{width: "100%", height: index % 3 == 0 ? hp(15) : hp(25), borderRadius: 35 }}
                  className="bg-gray-100"
                  sharedTransitionTag={item?.strMeal}
                 />
