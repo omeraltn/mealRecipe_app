@@ -54,7 +54,9 @@ const getRecipes = async (category = "Beef") =>{
 }
 
   const handleChangeCategory = category => {
+    getRecipes(category);
     setActiveCategory(category);
+    setMeals([])
     
   } 
   return (

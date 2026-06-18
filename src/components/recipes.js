@@ -5,6 +5,7 @@ import Loading from './loading';
 import MasonryList from '@react-native-seoul/masonry-list';
 import Animated, { FadeInDown } from 'react-native-reanimated';
 import { useNavigation } from '@react-navigation/native';
+import CachedImages from '../helpers';
 const Recipes = ({categories, meals}) => {
 
  const navigation = useNavigation();
@@ -43,11 +44,18 @@ const RecipeCard = ({item, index, navigation})=>{
              onPress={() => navigation.navigate("RecipeDetail", {...item})}
              
             >
-                <Image 
+              {/*<Image 
                  source={{uri: item?.strMealThumb}}
                  style={{width: "100%", height: index % 3 == 0 ? hp(25) : hp(35), borderRadius: 35 }}
                  className="bg-gray-100"
+                /> */}
+                <CachedImages
+                 source={{uri: item?.strMealThumb}}
+                 style={{width: "100%", height: index % 3 == 0 ? hp(25) : hp(35), borderRadius: 35 }}
+                 className="bg-gray-100"
+                 sharedTransitionTag={item?.strMeal}
                 />
+ 
                 <Text style={{fontSize: hp(1.5)}} className=" font-semibold text-neutral-600 ml-2">
                     {item?.strMeal?.length > 20 ? item?.strMeal?.substring(0, 20) + "..." : item?.strMeal}
                 </Text>
