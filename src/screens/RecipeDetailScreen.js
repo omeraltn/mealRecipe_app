@@ -8,6 +8,7 @@ import {ChevronLeftIcon, ClockIcon, FireIcon, HeartIcon, Square3Stack3DIcon, Use
 import Loading from '../components/loading';
 import axios from 'axios';
 import YouTubeIframe from 'react-native-youtube-iframe';
+import YoutubeIframe from 'react-native-youtube-iframe';
 
 
 const RecipeDetailScreen = (props) => {
@@ -46,7 +47,11 @@ const ingredientsIndexes  = (meal) => {
    }
    return indexes;
 }
-
+const getYoutubeVideoId = (url) => {
+   const regex = /[?&]v=([^&]+)/;
+   const match = url.match(regex);
+   return match ? match[1] : null;
+}
 
   return (
     <ScrollView
@@ -184,7 +189,11 @@ const ingredientsIndexes  = (meal) => {
                         Yemek Tarif Videosu
                       </Text>
                       <View style={{marginTop: hp(1)}}>
-                        
+                        <YoutubeIframe
+                         height={hp(30)}
+                         width={wp(92)}
+                         videoId={getYoutubeVideoId(meal?.strYoutube)}
+                         />
                       </View>
                        </Animated.View>
                 ) 
