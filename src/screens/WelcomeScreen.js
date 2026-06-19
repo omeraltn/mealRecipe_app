@@ -39,7 +39,7 @@ setTimeout(()=> navigation.navigate('Home'),2500);
     Pivok
   </Text>
     <Text className="font-medium text-white tracking-widest" style={{fontSize:hp(2)}}>
-    Yemeğin Doğru adresi
+    The right address for food
   </Text>
    </View>
     </View>

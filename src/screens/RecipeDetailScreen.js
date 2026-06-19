@@ -103,9 +103,9 @@ const getYoutubeVideoId = (url) => {
                 <View className="flex items-center py-2 space-y-1">
                   <Text style={{fontSize:hp(2)}} className="font-semibold text-neutral-600">35
                   </Text>
-                  <Text style={{fontSize:hp(1.3)}} className="font-bold text-neutral-700">Dakika
+                  <Text style={{fontSize:hp(1.3)}} className="font-bold text-neutral-700">Minute
                   </Text>
-                  <Text style={{fontSize:hp(1)}} className="font-semibold text-neutral-600">Hazırlık
+                  <Text style={{fontSize:hp(1)}} className="font-semibold text-neutral-600">Preparation
                   </Text>
                 </View>
                </View>
@@ -118,7 +118,7 @@ const getYoutubeVideoId = (url) => {
                 <View className="flex items-center py-2 space-y-1">
                   <Text style={{fontSize:hp(2)}} className="font-semibold text-neutral-600">03
                   </Text>
-                  <Text style={{fontSize:hp(1.3)}} className="font-bold text-neutral-700">Porsiyon
+                  <Text style={{fontSize:hp(1.3)}} className="font-bold text-neutral-700">Serving
                   </Text>
 
                 </View>
@@ -131,7 +131,7 @@ const getYoutubeVideoId = (url) => {
                 <View className="flex items-center py-2 space-y-1">
                   <Text style={{fontSize:hp(2)}} className="font-semibold text-neutral-600">103
                   </Text>
-                  <Text style={{fontSize:hp(1.3)}} className="font-bold text-neutral-700">Kalori
+                  <Text style={{fontSize:hp(1.3)}} className="font-bold text-neutral-700">Calorie
                   </Text>
 
                 </View>
@@ -144,7 +144,7 @@ const getYoutubeVideoId = (url) => {
                 <View className="flex items-center py-2 space-y-1">
                   <Text style={{fontSize:hp(2)}} className="font-semibold text-neutral-600">
                   </Text>
-                  <Text style={{fontSize:hp(1.3)}} className="font-bold text-neutral-700">Kolay
+                  <Text style={{fontSize:hp(1.3)}} className="font-bold text-neutral-700">Easy
                   </Text>
 
                 </View>
@@ -155,7 +155,7 @@ const getYoutubeVideoId = (url) => {
 
                {/* İçerikler */}
                <Animated.View entering={FadeInDown.delay(200).duration(700).springify().damping(12)} className="space-y-4 mt-8">
-                <Text style={{fontSize:hp(2.5)}} className="font-bold flex-1 text-neutral-700">Malzemeler</Text>
+                <Text style={{fontSize:hp(2.5)}} className="font-bold flex-1 text-neutral-700">Ingredients</Text>
                  <View className="space-y-2 ml-3">
                 {
                 ingredientsIndexes(meal).map((i) => (
@@ -174,7 +174,7 @@ const getYoutubeVideoId = (url) => {
 
                 {/* Talimatlar */}
                <Animated.View entering={FadeInDown.delay(200).duration(700).springify().damping(12)} className="space-y-4 mt-8">
-                <Text style={{fontSize:hp(2.5), marginBottom:hp(1.5)}} className="font-bold flex-1 text-neutral-700">Talimatlar</Text>
+                <Text style={{fontSize:hp(2.5), marginBottom:hp(1.5)}} className="font-bold flex-1 text-neutral-700">Instructions</Text>
 
 
                <Text style={{fontSize:hp(1.6), marginBottom:hp(2.5)}} className="text-neutral-700">
@@ -186,7 +186,7 @@ const getYoutubeVideoId = (url) => {
                 meal?.strYoutube && (
                     <Animated.View entering={FadeInDown.delay(300).duration(700).springify().damping(12)} className="mb-8 ">
                       <Text style={{fontSize:hp(2.5), marginBottom:hp(2)}} className="font-bold  text-neutral-700">
-                        Yemek Tarif Videosu
+                        Recipe Video
                       </Text>
                       <View style={{marginTop: hp(1)}}>
                         <YoutubeIframe

@@ -79,14 +79,14 @@ const getRecipes = async (category = "Beef") =>{
        
        {/* karsilama */}
        <View className="mx-4 space-y-2 mb-2 "> 
-       <Text style={{fontSize:hp(1.7)}} className="text-neutral-600"> Merhaba Ömer</Text>
+       <Text style={{fontSize:hp(1.7)}} className="text-neutral-600"> Hello Ömer</Text>
        <View>
-        <Text style={{fontSize:hp(3.8)}} className=" font-semibold text-neutral-600"> Kendi Yemeğini Yap</Text>
+        <Text style={{fontSize:hp(3.8)}} className=" font-semibold text-neutral-600">Make Your Own Meal</Text>
        </View>
          <Text style={{fontSize:hp(3.8)}} className=" font-semibold text-neutral-600"> 
           <Text className="text-amber-400">
-            Evde 
-          </Text> Kal
+            Stay 
+          </Text> Home
         </Text>
        </View>
        {/* arama alanı */}
@@ -104,7 +104,7 @@ const getRecipes = async (category = "Beef") =>{
         {/* Kategoriler */}
         <View>
          {
-          categories.length > 0 && <Categories categories={categories} activeCategory={activeCategory} setActiveCategory={setActiveCategory}  handleChangeCategory={handleChangeCategory}/>
+          categories.length > 0 && <Categories categories={categories} activeCategory={activeCategory} setActiveCategory={handleChangeCategory}  />
          }
         </View>
        {/* Tarifler */}

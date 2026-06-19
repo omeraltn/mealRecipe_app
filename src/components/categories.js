@@ -3,7 +3,7 @@ import React from 'react'
 import {widthPercentageToDP as wp, heightPercentageToDP as hp} from 'react-native-responsive-screen';
 import Animated, { FadeInDown } from 'react-native-reanimated';
 
-const Categories = ({categories, activeCategory, setActiveCategory,handleChangeCategory}) => {
+const Categories = ({categories, activeCategory, setActiveCategory}) => {
   return (
     <Animated.View entering={FadeInDown.duration(500).springify}>
      <ScrollView
